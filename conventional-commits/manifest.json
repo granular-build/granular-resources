@@ -1,0 +1,19 @@
+{
+  "id": "conventional-commits",
+  "name": "Conventional Commits",
+  "version": "1.0.0",
+  "owner": "granular",
+  "license": "granular-library",
+  "type": "skill",
+  "summary": "While it's on, your agent writes every commit in the Conventional Commits format - a type, an optional scope, and a clear one-line summary - so your git history reads like a changelog instead of a pile of \"updates\".",
+  "shape": "item",
+  "tags": [
+    "skill",
+    "git"
+  ],
+  "source": "granular",
+  "tile": {
+    "color": "slate",
+    "glyph": "git-commit"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "name": "carousel-export",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Headless export of HTML carousel slides to Instagram-ready PNGs.",
+  "scripts": {
+    "export": "node export.mjs",
+    "pack": "node postpack.mjs"
+  },
+  "dependencies": {
+    "playwright": "^1.48.0"
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "id": "publish-with-publer",
+  "name": "Publish with Publer",
+  "version": "1.1.0",
+  "stateful": true,
+  "owner": "granular",
+  "license": "granular-library",
+  "type": "automation",
+  "shape": "bundle",
+  "summary": "Set up Publer once, then publish any folder of media + a caption to any connected social network - Instagram, TikTok, YouTube, LinkedIn, X - as a photo, carousel, or video, now or scheduled. One command, no per-account setup; it discovers your workspace and accounts from your key.",
+  "tags": [
+    "marketing",
+    "social",
+    "automation",
+    "publishing"
+  ],
+  "source": "granular",
+  "cta": {
+    "kind": "install",
+    "primary": "Install"
+  },
+  "onInstall": "session",
+  "prompt": "Let's publish with Publer. FIRST read your state in granular-work/publish-with-publer/ (STATE.md, LOG.md, ASSETS.md): if STATE.md exists you are CONTINUING - the Publer account is already set up, so load my defaults (network, account, scheduling) and skip setup; if it's absent, walk me through the one-time Publer setup and save it to STATE.md. Then read the guide in granular-resources/publish-with-publer/RESOURCE.md and treat its rules as BINDING: identify the media folder to post, confirm network/account and now-or-scheduled, publish it, and record the live post link to LOG.md and ASSETS.md."
+}

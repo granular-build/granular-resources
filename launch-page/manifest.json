@@ -1,0 +1,20 @@
+{
+  "id": "launch-page",
+  "name": "Launch Page",
+  "version": "1.1.0",
+  "stateful": true,
+  "owner": "granular",
+  "license": "granular-library",
+  "type": "template",
+  "summary": "A clean, conversion-shaped landing page starter - hero, proof, features, call-to-action - built on Rad tokens, ready for your copy.",
+  "tags": [
+    "design",
+    "marketing",
+    "web",
+    "template"
+  ],
+  "tile": {
+    "color": "orange",
+    "glyph": "rocket"
+  }
+}

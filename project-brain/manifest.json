@@ -1,0 +1,23 @@
+{
+  "id": "project-brain",
+  "name": "Project Brain",
+  "version": "1.0.0",
+  "owner": "granular",
+  "license": "granular-library",
+  "type": "knowledge-base",
+  "summary": "This project's shared brain - mission, goals, a live roadmap board, and decisions, anchored at the repo root so every agent and teammate reads the same source. Powers the Kanban boards.",
+  "tagline": "A living roadmap board, grown from your docs",
+  "tags": [
+    "brain",
+    "knowledge-base",
+    "template"
+  ],
+  "seed": {
+    "mode": "immediate",
+    "prompt": "This project's brain is now set up in brain/ - the shared brain that powers the roadmap board. Now fill it from what's already here: scan THIS repo for docs that belong in the brain - README, CLAUDE.md/AGENTS.md, docs/*.md, ARCHITECTURE/CONTRIBUTING, root *.md - and anything roadmap / goal / decision / process-related. For each, PROPOSE how you'd fold it in (which node, which roadmap column) and wait for my go; never move or delete the originals - link to and summarize them (index over relocate), git is the net. Follow brain/'s own RESOURCE.md - its rules are binding. If there's LITTLE to pull in right now, say so plainly: there's not much here yet, and that's fine - as I keep building, the brain fills up and every agent gets smarter about this project. When you're done (or if there's nothing to fold in yet), open the live map with show_docs view 'map' so I can see its shape."
+  },
+  "tile": {
+    "color": "indigo",
+    "glyph": "brain"
+  }
+}

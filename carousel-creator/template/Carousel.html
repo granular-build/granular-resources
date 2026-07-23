@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Carousel - wireframe</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap">
+<style>
+/* ── BRAND SLOTS (filled during the session) ─────────────────────────────
+   --accent  brand colour      --paper  slide background     --ink  text
+   --grad    OPTIONAL gradient - set it for a gradient brand, then use the
+             .grad class on hero numerals, accents, and the CTA. Leave it
+             as the solid --accent fallback for single-colour brands.
+   logo: replace the LOGO frames with an <img>      handle: edit @[handle]
+   Logos/icons use .brand-mark so a flex parent never stretches them; only .imgframe/text are meant to fill.
+   fonts: swap the two families below
+   Ships NEUTRAL on purpose - a blank, beautiful wireframe.
+   Note: the slide counter lives BOTTOM-RIGHT (Instagram puts its own 1/N at the
+   top-right, so we keep ours out of that corner).
+
+   PREVIEW AUTO-SCALE: every slide is wrapped in a .stage that shrinks it to
+   fit the pane at any width. This is EXPORT-SAFE - at the exporter's 1200px
+   viewport the scale resolves to 1 (identity), so PNGs stay exactly
+   1080×1350. Do not remove the .stage wrappers or the script at the bottom. */
+:root{
+  --accent:#111; --paper:#ffffff; --ink:#141414; --muted:#9a9a9a; --line:#e4e4e4;
+  --grad:var(--accent);   /* OPTIONAL: replace with a linear-gradient(...) for gradient brands */
+  --s:1;                  /* unitless preview scale factor, set by the script below */
+}
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:'Space Grotesk',sans-serif;background:#2b2b2b;display:flex;flex-direction:column;align-items:center;gap:40px;padding:40px}
+/* .stage absorbs the scaled footprint so shrunk slides leave no gaps */
+.stage{width:calc(1080px*var(--s));height:calc(1350px*var(--s));flex-shrink:0}
+.slide{width:1080px;height:1350px;position:relative;overflow:hidden;background:var(--paper);color:var(--ink);transform-origin:top left}
+/* Only scale in the preview - gated so the 1200px export path is never touched */
+@media (max-width:1159px){ .stage>.slide{transform:scale(var(--s))} }
+.grad{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+.wm{position:absolute;bottom:56px;left:64px;display:flex;align-items:center;gap:16px;font-family:'IBM Plex Mono',monospace;font-size:22px;letter-spacing:.06em;color:var(--muted)}
+.wm .logo{width:40px;height:40px;border-radius:10px;border:2px dashed var(--line);display:flex;align-items:center;justify-content:center;font-size:11px;color:var(--muted);letter-spacing:.05em}
+.count{position:absolute;bottom:60px;right:64px;font-family:'IBM Plex Mono',monospace;font-size:20px;letter-spacing:.12em;color:var(--muted)}
+.swipe{position:absolute;bottom:60px;right:64px;font-family:'IBM Plex Mono',monospace;font-size:22px;color:var(--muted);letter-spacing:.06em}
+.logo-lg{width:132px;height:132px;border-radius:28px;border:2px dashed var(--line);display:flex;align-items:center;justify-content:center;font-family:'IBM Plex Mono',monospace;font-size:15px;color:var(--muted);letter-spacing:.08em}
+/* Brand marks (logos, icons, badges) are fixed-aspect replaced elements: opt them out of a flex
+   parent's default cross-axis (width) stretch so their ratio is never resized. Set one axis
+   (e.g. height) and let width follow. Reserve fill-behaviour for .imgframe and text. */
+.brand-mark{flex:none;align-self:flex-start}
+img.brand-mark,svg.brand-mark{width:auto}              /* replaced element: width follows the intrinsic ratio */
+.wm img.brand-mark,.wm svg.brand-mark{width:auto}      /* beat the .wm .logo box so watermark marks keep their ratio too */
+.pill{display:inline-block;font-family:'IBM Plex Mono',monospace;font-size:19px;letter-spacing:.14em;padding:11px 26px;border-radius:100px;text-transform:uppercase;color:var(--muted);border:1px solid var(--line)}
+h1{font-size:100px;font-weight:700;letter-spacing:-.04em;line-height:1.0;color:var(--ink)}
+h2{font-size:66px;font-weight:700;letter-spacing:-.03em;line-height:1.08;color:var(--ink)}
+.sub{font-size:30px;color:var(--muted);line-height:1.5}
+.body{font-size:30px;color:#5a5a5a;line-height:1.55}
+.ph{color:var(--muted)}
+.imgframe{flex:1;min-height:360px;width:100%;border:2px dashed var(--line);border-radius:24px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;color:var(--muted);font-family:'IBM Plex Mono',monospace}
+.imgframe .mk{width:88px;height:88px;border:2px solid var(--line);border-radius:16px;display:flex;align-items:center;justify-content:center;font-size:36px}
+</style>
+</head>
+<body>
+
+<!-- 01 · TITLE (cover) - centered, balanced -->
+<div class="stage"><div class="slide" style="display:flex;flex-direction:column;justify-content:center;padding:120px 80px 130px 80px;gap:44px">
+  <div class="logo-lg brand-mark">LOGO</div>
+  <div>
+    <h1><span class="ph">[ Title goes here ]</span></h1>
+    <p class="sub" style="margin-top:30px;max-width:840px"><span class="ph">[ One-line subtitle that earns the swipe ]</span></p>
+  </div>
+  <div class="wm"><div class="logo brand-mark">LOGO</div> @[handle]</div>
+  <div class="swipe">SWIPE →</div>
+</div></div>
+
+<!-- 02 · TITLE + SUBTITLE + IMAGE (combined) -->
+<div class="stage"><div class="slide" style="display:flex;flex-direction:column;padding:104px 80px 130px 80px;gap:40px">
+  <div>
+    <h2><span class="ph">[ Title for this slide ]</span></h2>
+    <p class="sub" style="margin-top:22px;max-width:880px"><span class="ph">[ A supporting subtitle line ]</span></p>
+  </div>
+  <div class="imgframe">
+    <div class="mk">▦</div>
+    <div style="font-size:19px;letter-spacing:.1em">IMAGE</div>
+    <div style="font-size:14px;letter-spacing:.05em">photo, screenshot, or graphic</div>
+  </div>
+  <div class="wm"><div class="logo brand-mark">LOGO</div> @[handle]</div>
+  <div class="count">02 / 05</div>
+</div></div>
+
+<!-- 03 · CONTENT -->
+<div class="stage"><div class="slide" style="display:flex;flex-direction:column;justify-content:center;padding:80px 80px 140px 80px;gap:40px">
+  <div class="pill" style="align-self:flex-start">[ Section ]</div>
+  <h2><span class="ph">[ A heading - the point of this slide ]</span></h2>
+  <p class="body" style="max-width:880px"><span class="ph">[ Body copy - a couple of supporting lines that explain the point in plain language. ]</span></p>
+  <div class="wm"><div class="logo brand-mark">LOGO</div> @[handle]</div>
+  <div class="count">03 / 05</div>
+</div></div>
+
+<!-- 04 · IMAGE (full) -->
+<div class="stage"><div class="slide" style="display:flex;flex-direction:column;padding:104px 80px 140px 80px;gap:36px">
+  <div class="imgframe">
+    <div class="mk">▦</div>
+    <div style="font-size:20px;letter-spacing:.1em">IMAGE</div>
+    <div style="font-size:15px;letter-spacing:.05em">drop a full-bleed photo, screenshot, or graphic here</div>
+  </div>
+  <p class="sub"><span class="ph">[ Caption for the image ]</span></p>
+  <div class="wm"><div class="logo brand-mark">LOGO</div> @[handle]</div>
+  <div class="count">04 / 05</div>
+</div></div>
+
+<!-- 05 · CTA - centered -->
+<div class="stage"><div class="slide" style="display:flex;flex-direction:column;justify-content:center;align-items:flex-start;padding:80px 80px 130px 80px;gap:44px">
+  <div class="logo-lg brand-mark">LOGO</div>
+  <h2 style="font-size:84px"><span class="ph">[ Closing line - the takeaway ]</span></h2>
+  <p class="body"><span class="ph">[ Follow @[handle] - and why ]</span></p>
+  <div class="wm"><div class="logo brand-mark">LOGO</div> @[handle]</div>
+  <div class="count">05 / 05</div>
+</div></div>
+
+<script>
+  /* Preview auto-scale: shrink each 1080-wide slide to fit the pane.
+     56 ≈ the body's 40px padding L+R minus a hair, keeps a small margin.
+     At the exporter's 1200px viewport s clamps to 1 → identity → PNGs stay 1080×1350. */
+  (function(){
+    var fit=function(){
+      var s=Math.min(1,(document.documentElement.clientWidth-56)/1080);
+      document.documentElement.style.setProperty('--s',s);
+    };
+    fit(); addEventListener('resize',fit);
+  })();
+</script>
+
+</body>
+</html>

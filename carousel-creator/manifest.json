@@ -1,0 +1,28 @@
+{
+  "id": "carousel-creator",
+  "name": "Carousel Creator",
+  "version": "1.4.0",
+  "stateful": true,
+  "owner": "granular",
+  "license": "granular-library",
+  "type": "template",
+  "shape": "bundle",
+  "summary": "A guided session that turns a topic into a styled, on-brand Instagram carousel - it reads your project's brain to pitch tailored ideas, talks through your brand, and writes a carousel worth swiping. Five slide types (title, title+subtitle+image, content, image, CTA). Pairs with Publish with Publer to go live.",
+  "tags": [
+    "marketing",
+    "design",
+    "template",
+    "social"
+  ],
+  "source": "granular",
+  "cta": {
+    "kind": "install",
+    "primary": "Install"
+  },
+  "onInstall": "session",
+  "prompt": "Let's create a carousel with Carousel Creator. FIRST read your state in granular-work/carousel-creator/ (STATE.md, LOG.md, ASSETS.md): if STATE.md exists you are CONTINUING - load my brand, skip the brand interview, and skim past carousels so you don't repeat them; if it's absent, start fresh and create it as you go. Then read the guide in granular-resources/carousel-creator/RESOURCE.md and treat its rules as BINDING, and run the guided session with me: pitch a few tailored topic ideas (from my brain if one exists), confirm or set my brand, and build the slides into an output folder I own (default marketing/carousels/<slug>/). When done, log the run to LOG.md and ASSETS.md.",
+  "tile": {
+    "color": "rose",
+    "glyph": "layers"
+  }
+}

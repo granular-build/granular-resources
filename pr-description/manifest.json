@@ -1,0 +1,23 @@
+{
+  "id": "pr-description",
+  "name": "PR Description",
+  "version": "1.0.0",
+  "owner": "granular",
+  "license": "granular-library",
+  "type": "prompt",
+  "summary": "A one-shot prompt that drafts a clear pull-request description from your branch's diff - what changed, why, and how to test - in a tidy, reviewer-friendly shape.",
+  "cta": {
+    "kind": "prompt"
+  },
+  "tags": [
+    "prompt",
+    "git",
+    "writing"
+  ],
+  "source": "granular",
+  "prompt": "Draft a pull-request description for the work on my current branch. First run `git --no-pager diff main...HEAD --stat` and skim the actual changes (read the fuller diff only where you need it). Then write the description in this shape: a one-line summary; a '## What changed' bullet list grounded in the diff; a '## Why' paragraph; and a '## How to test' checklist. Keep it concise and reviewer-friendly, and don't invent changes that aren't in the diff.",
+  "tile": {
+    "color": "sky",
+    "glyph": "document"
+  }
+}

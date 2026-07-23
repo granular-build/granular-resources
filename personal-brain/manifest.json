@@ -1,0 +1,18 @@
+{
+  "id": "personal-brain",
+  "name": "Personal Brain",
+  "version": "1.0.0",
+  "owner": "granular",
+  "license": "granular-library",
+  "type": "knowledge-base",
+  "summary": "Your personal operating system - mission, goals, the people, projects, and decisions in your life, in plain linked markdown your agents actually read. Zero lock-in.",
+  "tags": [
+    "brain",
+    "knowledge-base",
+    "template"
+  ],
+  "tile": {
+    "color": "violet",
+    "glyph": "brain"
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "id": "product-ui",
+  "name": "Product UI Shell",
+  "version": "1.1.0",
+  "stateful": true,
+  "owner": "granular",
+  "license": "granular-library",
+  "type": "template",
+  "summary": "A clean app shell - top bar, content area, empty states - that picks up your installed design system, so screen one of your product starts on-brand.",
+  "tagline": "From idea to a clickable screen, today",
+  "tags": [
+    "design",
+    "web",
+    "template"
+  ],
+  "seed": {
+    "mode": "immediate",
+    "prompt": "The Product UI Shell is now installed - a clean app shell to start screen one on-brand. Ask me one thing before you write code: my product in one sentence, and which screen to start with (landing page, main view, onboarding). The moment I answer, set up a tidy project folder and build that first screen starting from the shell's shell.html per its RESOURCE.md; if a design system is installed here, use its tokens so the first draft is already on-brand. Open it in the preview and we'll refine together like a design review - small steps, show me everything as you go."
+  },
+  "tile": {
+    "color": "blue",
+    "glyph": "device"
+  }
+}

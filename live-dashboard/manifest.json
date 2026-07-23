@@ -1,0 +1,25 @@
+{
+  "id": "live-dashboard",
+  "name": "Live Dashboard",
+  "version": "1.1.0",
+  "stateful": true,
+  "owner": "granular",
+  "license": "granular-library",
+  "type": "template",
+  "summary": "A clean one-page dashboard with believable placeholder numbers - built to be left open all day, wired for swapping in your real data.",
+  "tagline": "Your daily numbers on one page worth leaving open",
+  "tags": [
+    "design",
+    "web",
+    "data",
+    "template"
+  ],
+  "seed": {
+    "mode": "immediate",
+    "prompt": "The Live Dashboard is now installed - one clean page I can leave open all day. Follow its RESOURCE.md to stand up its dashboard.html with the believable placeholder numbers, and open it in the preview immediately so I'm reacting to something real - don't interview me first. Then ask me one question: which two or three numbers actually matter to me, and where do they live - a spreadsheet, an analytics tool, or just my head? Swap in my real numbers piece by piece. It should look good enough to live on a second screen."
+  },
+  "tile": {
+    "color": "teal",
+    "glyph": "grid"
+  }
+}

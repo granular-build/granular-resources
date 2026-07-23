@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>[Product name]</title>
+    <style>
+      :root,
+      [data-theme='light'] {
+        --rad-bg: #fafafa;
+        --rad-surface: #fff;
+        --rad-edge: #e8e8e9;
+        --rad-edge-strong: #d9d9db;
+        --rad-ink: #1b1c1e;
+        --rad-ink-muted: #5d5e61;
+        --rad-ink-faint: #8a8b8e;
+        --rad-accent: #ff5800;
+        --rad-accent-ink: #c84400;
+        --rad-radius-md: 10px;
+        --rad-radius-lg: 14px;
+        --rad-shadow-card: 0 1px 2px rgba(27, 28, 30, 0.06);
+      }
+      [data-theme='dark'] {
+        --rad-bg: #151618;
+        --rad-surface: #1d1e20;
+        --rad-edge: #232426;
+        --rad-edge-strong: #3a3b3e;
+        --rad-ink: #ededee;
+        --rad-ink-muted: #b8b9bb;
+        --rad-ink-faint: #8a8b8e;
+        --rad-accent: #ff5800;
+        --rad-accent-ink: #ff7a33;
+        --rad-shadow-card: 0 1px 2px rgba(0, 0, 0, 0.3);
+      }
+      * {
+        box-sizing: border-box;
+        margin: 0;
+      }
+      body {
+        font-family: -apple-system, system-ui, sans-serif;
+        background: var(--rad-bg);
+        color: var(--rad-ink);
+        line-height: 1.6;
+      }
+      .wrap {
+        max-width: 720px;
+        margin: 0 auto;
+        padding: 0 24px;
+      }
+      header {
+        padding: 18px 0;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+      }
+      .logo {
+        font-weight: 650;
+        letter-spacing: -0.01em;
+      }
+      .hero {
+        padding: 72px 0 56px;
+        text-align: center;
+      }
+      h1 {
+        font-size: clamp(32px, 6vw, 52px);
+        line-height: 1.1;
+        letter-spacing: -0.02em;
+        font-weight: 700;
+      }
+      .sub {
+        margin: 18px auto 0;
+        max-width: 520px;
+        font-size: 18px;
+        color: var(--rad-ink-muted);
+      }
+      .cta {
+        display: inline-block;
+        margin-top: 28px;
+        background: var(--rad-accent);
+        color: #fff;
+        text-decoration: none;
+        padding: 13px 28px;
+        border-radius: var(--rad-radius-md);
+        font-weight: 600;
+      }
+      .proof {
+        text-align: center;
+        color: var(--rad-ink-faint);
+        font-size: 13px;
+        padding-bottom: 48px;
+      }
+      .features {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+        gap: 16px;
+        padding-bottom: 64px;
+      }
+      .card {
+        background: var(--rad-surface);
+        border: 1px solid var(--rad-edge);
+        border-radius: var(--rad-radius-lg);
+        padding: 22px;
+        box-shadow: var(--rad-shadow-card);
+      }
+      .card h3 {
+        font-size: 15.5px;
+        margin-bottom: 6px;
+      }
+      .card p {
+        font-size: 14px;
+        color: var(--rad-ink-muted);
+      }
+      footer {
+        border-top: 1px solid var(--rad-edge);
+        padding: 28px 0;
+        text-align: center;
+        color: var(--rad-ink-faint);
+        font-size: 13px;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="wrap">
+      <header>
+        <div class="logo">[Product name]</div>
+        <a class="cta" style="padding: 9px 18px; font-size: 14px" href="#get">[Primary action]</a>
+      </header>
+      <section class="hero">
+        <h1>[One-line promise that names the outcome]</h1>
+        <p class="sub">[Two sentences max: who it's for and why it beats the old way.]</p>
+        <a class="cta" id="get" href="#">[Primary action] →</a>
+      </section>
+      <p class="proof">[Social proof: "Trusted by…", a number, or three customer names]</p>
+      <section class="features">
+        <div class="card">
+          <h3>[Benefit one]</h3>
+          <p>[How the product delivers it, one sentence.]</p>
+        </div>
+        <div class="card">
+          <h3>[Benefit two]</h3>
+          <p>[How the product delivers it, one sentence.]</p>
+        </div>
+        <div class="card">
+          <h3>[Benefit three]</h3>
+          <p>[How the product delivers it, one sentence.]</p>
+        </div>
+      </section>
+      <footer>© [Year] [Company] · [contact@example.com]</footer>
+    </div>
+  </body>
+</html>

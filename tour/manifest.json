@@ -1,0 +1,26 @@
+{
+  "id": "tour",
+  "name": "Show Me Around",
+  "version": "1.0.0",
+  "owner": "granular",
+  "license": "granular-library",
+  "type": "script",
+  "summary": "The five-minute welcome tour, choreographed: live demos the agent performs so every first session lands the same way - well.",
+  "tagline": "A five-minute tour, with live demos",
+  "tags": [
+    "onboarding",
+    "guide"
+  ],
+  "cta": {
+    "kind": "session"
+  },
+  "prompt": "I'm new here - show me what you can do with live demos, not a list. If granular-resources has the tour resource, PERFORM its TOUR.md script exactly as written - one act at a time, waiting for me between acts. If it isn't installed, improvise the same shape: run something real in the terminal and narrate it, create a brain note and show me the file, the map, and the list, build a tiny page and open it in the preview, put an item on my roadmap board, do one fun trick - like making my Mac say hello out loud - and finish by offering to make this session the boss so I can see workers in action. After each step, one plain-English sentence on what it means I could build with you. Small live moments beat one big demo.",
+  "seed": {
+    "mode": "immediate",
+    "prompt": "The Show Me Around tour is now installed. PERFORM its TOUR.md script exactly as written - one act at a time, running real commands live, waiting for me between acts; never list what's coming. After each act, one plain-English sentence on what it means I could build with you. Follow its RESOURCE.md - the script's rules are binding, especially the brain-install disclosure and the wrap-up keep-or-remove question. Small live moments beat one big demo."
+  },
+  "tile": {
+    "color": "amber",
+    "glyph": "compass"
+  }
+}

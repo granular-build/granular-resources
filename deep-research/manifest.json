@@ -1,0 +1,26 @@
+{
+  "id": "deep-research",
+  "name": "Deep Research",
+  "version": "1.0.0",
+  "owner": "granular",
+  "license": "granular-library",
+  "type": "template",
+  "summary": "A report template that forces a point of view: plain-English summary, the findings that matter, the strongest counter-evidence, and a source for every claim.",
+  "tagline": "A sourced point of view, not a pile of links",
+  "tags": [
+    "research",
+    "writing"
+  ],
+  "cta": {
+    "kind": "session"
+  },
+  "prompt": "I need something researched properly, with findings reported right here in chat - a point of view, not a pile of links. Ask me one question to start: what's the topic, and what decision is it feeding? That changes what useful looks like. Then dig in. If granular-resources has the deep-research resource, deliver the findings in its REPORT.md shape per its RESOURCE.md; either way I want: a plain-English summary I could repeat in a meeting, the three or four findings that matter, the strongest evidence AGAINST the obvious take, and a source for every claim. If the findings would land better as a visual one-pager, offer to build one and show it in the preview.",
+  "seed": {
+    "mode": "immediate",
+    "prompt": "Deep Research is now installed. I need something researched properly, with findings reported right here in chat - a point of view, not a pile of links. Ask me one question to start: what's the topic, and what decision is it feeding? That changes what useful looks like. Then dig in and deliver the findings in the resource's REPORT.md shape per its RESOURCE.md: a plain-English summary I could repeat in a meeting, the three or four findings that matter, the strongest evidence AGAINST the obvious take, and a source for every claim. If the findings would land better as a visual one-pager, offer to build one and show it in the preview."
+  },
+  "tile": {
+    "color": "green",
+    "glyph": "search"
+  }
+}

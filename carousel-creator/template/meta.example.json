@@ -1,0 +1,9 @@
+{
+  "title": "[Carousel title - your reference, not shown on the slides]",
+  "platform": "instagram",
+  "type": "carousel",
+  "caption": "[The post caption - hook, value, and a call to action. Keep hashtags OUT of here.]",
+  "hashtags": ["#tag1", "#tag2", "#tag3", "#tag4", "#tag5"],
+  "cta": { "keyword": "", "line": "", "commentEcho": "" },
+  "schedule": { "date": "", "time": "" }
+}
